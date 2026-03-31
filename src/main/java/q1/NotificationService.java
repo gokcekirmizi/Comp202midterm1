@@ -11,6 +11,9 @@ public class NotificationService {
     public static NotificationService getInstance() {
         // TODO:
         // Ensure only one instance is created
+        private (List<NotificationService> getInstance()){
+
+        }
        return null;
     }
 

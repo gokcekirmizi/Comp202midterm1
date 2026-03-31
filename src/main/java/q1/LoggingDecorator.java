@@ -10,6 +10,12 @@ public class LoggingDecorator extends NotifierDecorator {
     public void send(String message) {
         // TODO:
         // 1. Log the message BEFORE sending
+
         // 2. Call parent behavior
+        public void sendNotification(Notifier notifier, String message) {
+            notifier.send(message);
+        }
+
+        }
     }
 }

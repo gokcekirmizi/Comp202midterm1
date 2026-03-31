@@ -6,7 +6,7 @@ public class AppointmentManager {
     private SMSService smsService = new SMSService();
 
     public void notifyPatient(String message) {
-        smsService.sendSMS(message);
+        smsService.send(message);
     }
 }
 
